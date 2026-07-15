@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Уляля Чат</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: #0f0c1b;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        /* Шапка */
+        header {
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(45deg, #ff007f, #7f00ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0px 0px 20px rgba(127, 0, 255, 0.5);
+        }
+
+        header p {
+            color: #8b85a3;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        /* Главная панель статуса */
+        .status-container {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .status-badge {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px 30px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.02);
+        }
+
+        .status-active {
+            color: #00ffcc;
+            text-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+        }
+
+        /* Кнопки управления */
+        .controls {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            border: none;
+            outline: none;
+            padding: 18px;
+            border-radius: 16px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.1s ease, filter 0.2s ease;
+            width: 100%;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        /* Кнопка Поиска (Розовая неоновая) */
+        .btn-search {
+            background: linear-gradient(135deg, #ff007f, #ff007f);
+            color: white;
+            box-shadow: 0 5px 20px rgba(255, 0, 127, 0.4);
+        }
+
+        /* Кнопка Стоп/Пропустить */
+        .btn-stop {
+            background: #2a244d;
+            color: #ff4a4a;
+            border: 1px solid rgba(255, 74, 74, 0.2);
+        }
+
+        /* Кнопка микрофона */
+        .btn-mute {
+            background: #1d1936;
+            color: #a5a1b8;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .muted {
+            color: #ff4a4a;
+            border-color: rgba(ff, 4a, 4a, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Уляля!</h1>
+        <p>Голосовая рулетка в твоем кармане</p>
+    </header>
+
+    <div class="status-container">
+        <div class="status-badge" id="statusText">
+            Нажми <span class="status-active">Поиск</span>, чтобы начать
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="btn-search" id="startBtn">Искать собеседника</button>
+        <button class="btn-stop" id="stopBtn" style="display: none;">Пропустить</button>
+        <button class="btn-mute" id="muteBtn">🎤 Микрофон: Вкл</button>
+    </div>
+
+    <script>
+        // Тут будет логика подключения
+    </script>
+</body>
+</html>
